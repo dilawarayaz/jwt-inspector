@@ -4,7 +4,7 @@
 
 Paste any JSON Web Token and decode it right in your browser: header, payload, and every claim explained in plain English — plus a live expiry countdown and security warnings. No sign-up, no uploads, no API keys.
 
-👉 **Live demo:** https://jwt-inspector.vercel.app/
+👉 **Live demo:** https://jwt-inspector-delta.vercel.app/
 
 ## What it does
 
